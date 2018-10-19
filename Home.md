@@ -1,6 +1,6 @@
 Welcome to the MastersToolskit-Content wiki!
 
-**How to upload your maps:**
+**How to upload your maps with a home folder:**
 1. Make a Github account
 2. Fork this project
 ![](https://i.imgur.com/rdnTsEr.png)
@@ -16,4 +16,7 @@ Welcome to the MastersToolskit-Content wiki!
 ![](https://i.imgur.com/QDhghn3.png)
 4. make a pull request to merge it back to the Master.
 
+
+**How to upload your maps File and Forget method:**
+TODO
 After this the moderators will review the code and merge it into the master or provide feedback.
