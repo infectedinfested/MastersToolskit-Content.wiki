@@ -4,7 +4,7 @@ Welcome to the MastersToolskit-Content wiki!
 1. Make a Github account
 2. Fork this project
 ![](https://i.imgur.com/rdnTsEr.png)
-   By forking, you will make your own "Branch" of the project.
+   By forking, you will make your own "Copy (Branch)" of the project.
 4. Download a Gitmanager, (My recommendation is [gitkraken](https://www.gitkraken.com/))
 5. link the Repository to a folder on your Computer.
 ![](https://i.imgur.com/sHbOu3c.png)
