@@ -25,6 +25,13 @@ DONE
   ![](https://i.imgur.com/HplaUMq.png)
 3. Drag and drop your files
 ![](https://i.imgur.com/8ILZtwv.png)
+4. Ask for a Pull Request
+![](https://i.imgur.com/05fXdws.png)
+5. Fill in the Details
+![](https://i.imgur.com/412CXys.png)
+6. Commit your shit
+![](https://i.imgur.com/cDjm68j.png)
 DONE
+
 
 After this the moderators will review the code and merge it into the master or provide feedback.
