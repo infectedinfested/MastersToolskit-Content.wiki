@@ -33,5 +33,8 @@ DONE
 ![](https://i.imgur.com/cDjm68j.png)
 DONE
 
+If these steps still frighten you, you can always send your content via mail to Kevin.vandenheede@gmail.com
+
+**DON'T FORGET TO ADD A PICTURE**
 
 After this the moderators will review the code and merge it into the master or provide feedback.
