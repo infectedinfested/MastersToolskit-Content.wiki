@@ -14,11 +14,17 @@ Welcome to the MastersToolskit-Content wiki!
 ![](https://i.imgur.com/KAPN88E.png)   
 8. Commit your changes
 ![](https://i.imgur.com/QDhghn3.png)
-4. make a pull request to merge it back to the Master.
-
+9. make a pull request to merge it back to the Master.
+DONE
 
 **How to upload your maps File and Forget method:**
-
-TODO
+1. Make a Github account
+2. Fork this project
+![](https://i.imgur.com/rdnTsEr.png)
+   By forking, you will make your own "Copy (Branch)" of the project.
+  ![](https://i.imgur.com/HplaUMq.png)
+3. Drag and drop your files
+![](https://i.imgur.com/8ILZtwv.png)
+DONE
 
 After this the moderators will review the code and merge it into the master or provide feedback.
